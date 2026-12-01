@@ -1,0 +1,87 @@
+name: ภารกิจไม่ผ่าน / Mission problem
+description: ภารกิจใน Scene ให้ผลไม่ตรงที่ควร / A Scene mission gives the wrong result
+title: "[Mission] "
+labels: ["mission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่แจ้ง ก่อนแนบรูปหรือ log ให้ลบหรือเบลอรหัสผ่าน PIN IP address และชื่อคน
+        Thank you. Before attaching pictures or logs, remove or blur passwords, PINs, IP addresses and names.
+  - type: input
+    id: scene_version
+    attributes:
+      label: รุ่นของ Scene / Scene version
+      description: ดูที่เมนู About / See About
+      placeholder: "0.6.8"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: ระบบ (ซีน) และชื่อภารกิจ / System (scene) and mission
+      placeholder: "healthcare: bed_exit (ผู้ป่วยลุกจากเตียง)"
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: ตัวอย่างที่ใช้ / Example used
+      description: ชื่อใน Example Explorer ของ BENTO IDE หรือ "โปรแกรมของฉันเอง" / Name in BENTO IDE's Example Explorer, or "my own program"
+      placeholder: "Smart HMI: หอผู้ป่วย + BENTO Scene (กลาง)"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: ภาษา / Language
+      options: ["MicroPython", "C", "Blocks", "Flow"]
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: รันที่ไหน / Where it ran
+      options: ["BENTO Emulator", "Eva Kit", "TESAIoT Dev Kit", "reTerminal", "อื่นๆ / Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: paired
+    attributes:
+      label: จับคู่กับ Scene หรือไม่ / Paired with Scene?
+      options: ["จับคู่แล้ว / Paired", "ไม่ได้จับคู่ / Not paired", "ไม่แน่ใจ / Not sure"]
+    validations:
+      required: true
+  - type: dropdown
+    id: speed
+    attributes:
+      label: ความเร็วของ Scene / Scene speed
+      options: ["x1", "x10", "x60", "ไม่แน่ใจ / Not sure"]
+  - type: textarea
+    id: saw
+    attributes:
+      label: Scene แสดงผลอะไร / What Scene showed
+      description: คัดลอกข้อความผลภารกิจมาวาง หรือแนบรูป / Paste the mission result text, or attach a picture
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: ควรเป็นอย่างไร / What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนที่ทำ / Steps
+      placeholder: |
+        1. เปิดซีน ... / Open the scene ...
+        2. กด Start ภารกิจ ... / Start the mission ...
+        3. ...
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: ความเป็นส่วนตัว / Privacy
+      options:
+        - label: ไม่มีรหัสผ่าน PIN IP address หรือชื่อคนในเรื่องนี้ / There are no passwords, PINs, IP addresses or names in this report
+          required: true

@@ -1,0 +1,65 @@
+name: จับคู่และการเชื่อมต่อ / Pairing and connection
+description: บอร์ดหรือ Emulator ต่อ Scene ไม่ได้ หรือถูกตัดการเชื่อมต่อ / A board or the Emulator cannot connect or is disconnected
+title: "[Pairing] "
+labels: ["pairing", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ลองดู "ปัญหาที่พบบ่อย" ใน README ก่อน ส่วนใหญ่แก้ได้ด้วยการจับคู่ใหม่และติ๊กสิทธิ์ให้ครบ
+        Check "Common problems" in the README first. Most cases are solved by pairing again with the right boxes ticked.
+  - type: input
+    id: scene_version
+    attributes:
+      label: รุ่นของ Scene / Scene version
+      placeholder: "0.6.8"
+    validations:
+      required: true
+  - type: input
+    id: ide_version
+    attributes:
+      label: รุ่นของ BENTO IDE / BENTO IDE version
+      description: ดูที่มุมล่างของ IDE / See the bottom corner of the IDE
+  - type: dropdown
+    id: device
+    attributes:
+      label: อุปกรณ์ / Device
+      options: ["BENTO Emulator", "Eva Kit", "TESAIoT Dev Kit", "reTerminal", "อื่นๆ / Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: ข้อความที่เห็น / Message shown
+      description: คัดลอกข้อความจาก Scene หรือจากจอบอร์ด (เบลอ IP) / Copy the message from Scene or from the board screen (blur the IP)
+      placeholder: "Scene ปิดการเชื่อมต่อของ ... : ส่งข้อความนอกพื้นที่ที่ได้รับอนุญาต"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: บทบาทที่เลือกตอนจับคู่ / Role chosen when pairing
+      options: ["เซนเซอร์ / Sensor", "ผู้ควบคุม (สั่งงานได้) / Operator", "เกตเวย์ / Gateway", "ไม่แน่ใจ / Not sure"]
+  - type: textarea
+    id: ticked
+    attributes:
+      label: ช่องที่ติ๊กในแผ่นจับคู่ / Boxes ticked on the pairing sheet
+      placeholder: "อ่านค่า: ติ๊ก, gateway/status: ติ๊ก, ward/ack: ไม่ติ๊ก"
+  - type: dropdown
+    id: scene_ip
+    attributes:
+      label: ใส่ SCENE_IP ในโค้ดแล้วหรือยัง (บอร์ดจริง) / SCENE_IP set in the code (real board)?
+      options: ["ใส่แล้ว / Yes", "ยังไม่ได้ใส่ / No", "ใช้ Emulator / Using the Emulator"]
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนที่ทำ / Steps
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: ความเป็นส่วนตัว / Privacy
+      options:
+        - label: ไม่มีรหัสผ่าน PIN รหัสจับคู่ IP address หรือชื่อคนในเรื่องนี้ / There are no passwords, PINs, pairing codes, IP addresses or names in this report
+          required: true

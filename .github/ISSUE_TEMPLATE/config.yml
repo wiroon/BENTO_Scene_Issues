@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: แจ้งปัญหาความปลอดภัยแบบส่วนตัว / Report a security problem privately
+    url: https://github.com/wiroon/BENTO_Scene_Issues/security/advisories/new
+    about: อย่าแจ้งช่องโหว่เป็น issue สาธารณะ / Do not report weaknesses as public issues.
+  - name: คู่มือ BENTO / BENTO guide
+    url: https://ide.tesaiot.com/
+    about: อ่านวิธีใช้ Scene และการจับคู่บอร์ด / How to use Scene and pair a board.

@@ -1,0 +1,50 @@
+name: Scene ทำงานผิด / Scene bug
+description: ตัวโปรแกรม Scene ค้าง ปิดเอง หรือแสดงผลผิด / Scene itself freezes, closes or shows something wrong
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: input
+    id: scene_version
+    attributes:
+      label: รุ่นของ Scene / Scene version
+      placeholder: "0.6.8"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: ระบบปฏิบัติการ / Operating system
+      options: ["macOS", "Windows", "Linux", "Raspberry Pi / reTerminal"]
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: เกิดอะไรขึ้น / What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนที่ทำให้เกิดซ้ำ / Steps to repeat it
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: ควรเป็นอย่างไร / What you expected
+  - type: textarea
+    id: evidence
+    attributes:
+      label: รูปหรือ log / Pictures or logs
+      description: เบลอรหัสผ่าน PIN IP address และชื่อคนก่อนแนบ / Blur passwords, PINs, IP addresses and names first
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: ความเป็นส่วนตัว / Privacy
+      options:
+        - label: ไม่มีรหัสผ่าน PIN IP address หรือชื่อคนในเรื่องนี้ / There are no passwords, PINs, IP addresses or names in this report
+          required: true

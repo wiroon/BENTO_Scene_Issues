@@ -1,0 +1,22 @@
+name: ข้อเสนอแนะ / Suggestion
+description: ความสามารถใหม่ ภารกิจใหม่ หรือการปรับปรุง / A new feature, a new mission or an improvement
+title: "[Idea] "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: อยากให้มีอะไร / What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: ใช้ทำอะไร หรือช่วยใครในงานจริง / What it is for, or who it helps in real work
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: ระบบ (ซีน) ที่เกี่ยวข้อง ถ้ามี / Related system (scene), if any
+      placeholder: "farm, hotel, datacenter ..."
