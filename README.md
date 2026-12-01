@@ -68,10 +68,6 @@ Type the address of the computer running Scene into `SCENE_IP` before Program to
 ยินดีรับ pull request สำหรับเอกสารใน repo นี้ ตัวอย่างโปรแกรมที่ทำให้ปัญหาเกิดซ้ำได้ และข้อเสนอภารกิจใหม่ (เขียนเป็นไฟล์ markdown ใน `proposals/`) การแก้โค้ดของ Scene ทีม BENTO เป็นผู้ทำ
 Pull requests are welcome for the documents in this repository, for small programs that reproduce a problem, and for new mission proposals (as a markdown file under `proposals/`). Changes to Scene's code are made by the BENTO team.
 
-## เอกสาร / Documentation
-
-- คู่มือ BENTO / BENTO guide: https://ide.tesaiot.com/
-
 ## การดูแลเรื่องที่แจ้ง / How reports are handled
 
 ทีมจะติดป้ายให้แต่ละเรื่อง (เช่น `mission`, `pairing`, `needs-info`) ถ้าต้องการข้อมูลเพิ่มจะถามในเรื่องนั้น เรื่องที่ไม่มีการตอบกลับ 14 วันหลังติดป้าย `needs-info` อาจถูกปิด และเปิดใหม่ได้เสมอ
