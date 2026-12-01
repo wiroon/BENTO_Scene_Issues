@@ -5,9 +5,6 @@ BENTO Suite by BDH · Part of the TESAIoT Foundation ecosystem
 ที่นี่คือที่แจ้งปัญหา ถามคำถาม และเสนอแนะเกี่ยวกับ **BENTO Scene** และการใช้ Scene ร่วมกับ BENTO IDE, Smart HMI และบอร์ด (Eva Kit, TESAIoT Dev Kit, reTerminal)
 This is the place to report problems, ask questions and suggest improvements for **BENTO Scene**, and for using Scene together with BENTO IDE, Smart HMI examples and boards (Eva Kit, TESAIoT Dev Kit, reTerminal).
 
-ซอร์สโค้ดของ Scene ไม่ได้อยู่ใน repo นี้ ทีม BENTO จะรับเรื่องจากที่นี่ แก้ แล้วแจ้งกลับใน issue เดิม
-Scene's source code is not in this repository. The BENTO team picks up reports here, fixes them and replies in the same issue.
-
 ---
 
 ## ก่อนแจ้ง / Before you report
